@@ -12,10 +12,6 @@ Programmable from 20 to 200 A
 1 mΩ (5 A max at 1 Ω)
 * Precision
 ± 1% from 50 µΩ to 1Ω
-
-https://github.com/user-attachments/assets/dcd5b432-9118-4bc7-a817-6f74bc07b773
-
-
 * Output voltage
 110 VAC: 4.2 V @ 200 A 220 VAC: 8.6 V @ 200 A
 * Maximum load resistance
@@ -26,6 +22,7 @@ https://github.com/user-attachments/assets/dcd5b432-9118-4bc7-a817-6f74bc07b773
 ![z7502824787263_5d5c0644d950e633beee6892f5b0a173](https://github.com/user-attachments/assets/6cc580a3-e4a3-4b2e-a5c6-9a7ca1935941)
 
 
+https://github.com/user-attachments/assets/dcd5b432-9118-4bc7-a817-6f74bc07b773
 
 https://github.com/user-attachments/assets/25aa01c3-8a43-4fed-a90f-9da2ab69bc4d
 
